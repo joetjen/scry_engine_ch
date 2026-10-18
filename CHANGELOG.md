@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Licensed under the Apache License 2.0 (`Apache-2.0`); it was MIT.
+
 ### Added
 
 - Initial release: `Scry.Engine.Ch` -- a real, kind-independent `Scry.Core.EngineBehaviour` implementation over ClickHouse via the `ch` driver, modeled on `scry_engine_exqlite`/`scry_engine_duckdbex`'s own single-authoritative-`execute/3` architecture. Closes a validation gap already committed to (the time-series kind, framed around "the RabbitMQ/ClickHouse use case") -- `scry_time_series`'s own `LAST`-lowering already rewrites into an ordinary `WHERE` predicate before any engine sees it, so no time-series-specific code was needed here, only a correct general engine.
